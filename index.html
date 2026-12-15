@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Kyle John Palaca, aspiring Web Developer.">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Kyle John Palaca | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Kyle John Palaca home">K<span>.</span>P</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> BSIT STUDENT · ASPIRING WEB DEVELOPER</p>
+        <h1>Building simple,<br><span>thoughtful</span> digital<br>experiences.</h1>
+        <p class="hero-intro">Hi, I'm <strong>Kyle John Palaca</strong>. I'm an IT student learning to turn ideas into useful, accessible websites through clean design and code.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="social-links" aria-label="Social links">
+          <a data-social="github" href="#" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a data-social="linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:palaca90@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img class="profile-photo" src="assets/profile-photo.jfif" alt="Portrait of Kyle John Palaca at the beach">
+          <div class="portrait-caption"><span>01 / ABOUT ME</span><span>BASED IN THE PHILIPPINES</span></div>
+        </div>
+        <div class="floating-note"><span class="note-star">✳</span><span>Curious by nature.<br>Always learning.</span></div>
+      </div>
+      <div class="hero-bottom"><span>PORTFOLIO / 2026</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01 — A LITTLE INTRODUCTION</p>
+          <h2>Learning today.<br>Creating for <em>tomorrow.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm Kyle John Palaca, a Bachelor of Science in Information Technology student at Cavite State University – Bacoor City Campus. I'm building my foundation in web development and enjoy learning how design and technology work together.</p>
+          <p>My current focus is strengthening my HTML, CSS, and JavaScript skills while creating small projects that help me practice problem-solving, layout, and interactive experiences.</p>
+          <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — SELECTED WORK</p><h2>Projects<span class="period">.</span></h2></div>
+        <p class="section-aside">A few things I've worked on<br>while learning and experimenting.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-art arduino-art">
+            <span class="art-label">HARDWARE / PROTOTYPE</span>
+            <div class="circuit-graphic" aria-hidden="true">
+              <span class="circuit-line line-one"></span><span class="circuit-line line-two"></span>
+              <span class="chip">UNO</span><span class="sensor sensor-one">PIR</span><span class="sensor sensor-two">TEMP</span>
+              <span class="circuit-node node-one"></span><span class="circuit-node node-two"></span><span class="circuit-node node-three"></span>
+            </div>
+            <span class="art-index">01</span>
+          </div>
+          <div class="project-info">
+            <div class="project-title-row"><h3>Arduino Sensor-Based Automation</h3><span class="project-number">01 / 02</span></div>
+            <p class="project-summary">A student prototype exploring sensor-based monitoring and device control. The concept combines occupancy and environmental inputs with an LCD and a motor-control circuit.</p>
+            <div class="project-meta">
+              <div><span class="meta-label">PROBLEM / GOAL</span><p>Explore how sensor readings can be used as inputs for a simple automated system.</p></div>
+              <div><span class="meta-label">MY ROLE</span><p>Student developer — circuit assembly, Arduino coding, and simulation troubleshooting.</p></div>
+            </div>
+            <div class="tag-list"><span>Arduino</span><span>C/C++</span><span>PIR</span><span>TMP36</span><span>LDR</span><span>I2C LCD</span></div>
+            <p class="project-status">Status: prototype / development in progress</p>
+            <div class="project-links"><a href="#contact">Ask about this project ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art profile-art">
+            <span class="art-label">WEB DESIGN / FRONTEND</span>
+            <div class="mini-browser">
+              <div class="browser-top"><i></i><i></i><i></i><span>profile-card.html</span></div>
+              <div class="mini-profile"><div class="mini-avatar">KP</div><b>MY PROFILE</b><span>Student · IT</span><div class="mini-buttons"><i>CONTACT</i><i>FOLLOW</i></div></div>
+            </div>
+            <span class="art-index">02</span>
+          </div>
+          <div class="project-info">
+            <div class="project-title-row"><h3>HTML & CSS Profile Card</h3><span class="project-number">02 / 02</span></div>
+            <p class="project-summary">A personal profile card created as a CSS laboratory activity, using a centered card layout, profile image, text hierarchy, and action buttons.</p>
+            <div class="project-meta">
+              <div><span class="meta-label">PROBLEM / GOAL</span><p>Practice presenting personal information in a clear, visually organized card.</p></div>
+              <div><span class="meta-label">MY ROLE</span><p>Designed and coded the page structure and styling as an individual class activity.</p></div>
+            </div>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>Flexbox</span><span>Box Model</span></div>
+            <div class="project-links"><a href="#contact">Ask about this project ↗</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">These are the projects currently featured in my portfolio. More work will be added as I continue learning.</p>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 — MY TOOLKIT</p><h2>Skills<span class="period">.</span></h2></div>
+          <p class="section-aside">The tools and technologies<br>I'm currently learning.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group"><span class="skill-index">01</span><h3>Languages</h3><ul><li>HTML5 <span>Learning</span></li><li>CSS3 <span>Learning</span></li><li>JavaScript <span>Basic</span></li></ul></div>
+          <div class="skill-group"><span class="skill-index">02</span><h3>Web & Layout</h3><ul><li>Responsive layouts <span>Practicing</span></li><li>Flexbox <span>Practicing</span></li><li>CSS Box Model <span>Practicing</span></li></ul></div>
+          <div class="skill-group"><span class="skill-index">03</span><h3>Tools & Hardware</h3><ul><li>Arduino <span>Basic</span></li><li>Tinkercad <span>Basic</span></li><li>Git / GitHub <span>To develop</span></li></ul></div>
+        </div>
+        <p class="skills-disclaimer">Skill levels reflect my current learning experience, not professional certification.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 — EDUCATION & GROWTH</p><h2>Experience<span class="period">.</span></h2></div>
+        <p class="section-aside">Building knowledge through<br>coursework and practice.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-date">CURRENT</span><div><h3>Bachelor of Science in Information Technology</h3><p class="timeline-place">Cavite State University — Bacoor City Campus</p><p>Coursework includes Web Systems and Technologies. Developing foundational skills through laboratory activities and hands-on projects.</p></div><span class="timeline-type">EDUCATION</span></article>
+        <article class="timeline-item"><span class="timeline-date">COURSEWORK</span><div><h3>Web Systems and Technologies 1</h3><p class="timeline-place">Laboratory Activity #3 — CSS</p><p>Practiced HTML structure, CSS selectors, typography, colors, the box model, Flexbox, backgrounds, and text transformations through a profile-card exercise.</p></div><span class="timeline-type">ACADEMIC</span></article>
+      </div>
+      <p class="project-note">No internships, certifications, or hackathons have been listed yet. This section can be updated as you gain experience.</p>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-content">
+        <p class="eyebrow">05 — GET IN TOUCH</p>
+        <h2>Let's make<br>something <em>useful.</em></h2>
+        <p class="contact-intro">I'm open to learning opportunities, collaboration, and conversations about web development.</p>
+        <a class="contact-email" href="mailto:palaca90@gmail.com">palaca90@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-bottom"><span>PHILIPPINES</span><div><a data-social="github" href="#" target="_blank" rel="noreferrer">GITHUB ↗</a><a data-social="linkedin" href="#" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home">K<span>.</span>P</a><span>© <span id="year"></span> Kyle John Palaca</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
